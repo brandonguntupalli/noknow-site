@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SB77UBWZJA.app.noknow"],
+        "components": [
+          { "/": "/p/*", "comment": "community post links (future)" },
+          { "/": "/id/*", "comment": "shared ID result links (future)" }
+        ]
+      }
+    ]
+  }
+}

@@ -41,7 +41,7 @@
 <li><strong>Content derived from your clip.</strong> While we identify a song we extract words that are sung or spoken in the clip, text shown on screen, and acoustic features such as tempo and key. For a clip you post, our server also writes down the words heard in it so they can be checked against the community rules.</li>
 <li><strong>Account records.</strong> A random account ID, the date you joined, sign-in tokens for up to 10 devices (stored as hashes), recent failed sign-in attempts, how many IDs you've used this month, your in-app activity alerts, moderation decisions about your content, and any copyright strikes or bans.</li>
 <li><strong>Phone ID.</strong> A random ID the app creates for your phone and keeps in its secure storage (the iPhone Keychain), so it stays the same if you reinstall. It says nothing about you; we use it only to stop abuse: one account per phone, and the 3 free IDs a month are counted per phone. If you delete your account, the same phone can make a new one after 30 days.</li>
-<li><strong>Purchase records.</strong> If you subscribe, Apple sends our server a signed record of the purchase. We keep the original transaction ID, the product and the expiry date. A random ID we create for your account (Apple calls it an "appAccountToken") is attached to the purchase so it unlocks the right account. We never receive your payment card details.</li>
+<li><strong>Purchase records.</strong> If you subscribe or buy a deep-search pack, our server receives a record of the purchase (through RevenueCat). We keep the original transaction ID, the product, the expiry date for subscriptions, and how many pack deep searches you have left. A random ID we create for your account (Apple calls it an "appAccountToken") is attached to the purchase so it unlocks the right account. We never receive your payment card details.</li>
 </ul>
 <h3>Information from other sources</h3>
 <ul>
@@ -58,6 +58,7 @@
 <h3>Information stored only on your device</h3>
 <p>Your list of ID'd songs and your saved tracks are stored only in the app on your device. The app also keeps your username and a sign-in token so you stay signed in. Deleting the app deletes them.</p>
 
+<p><strong>Share cards.</strong> When you share a result, the share card (an animation and image with the song's title, artist and cover) is made on your phone. It isn't uploaded to us; it goes only where you choose in the share sheet.</p>
 <h2 id="tech">Tracking and other technologies</h2>
 <p><strong>No cookies or trackers.</strong> The app and our website don't use advertising or analytics cookies, pixels, SDKs or similar tracking technologies. The app uses on-device storage only to remember your songs, your sign-in and your settings.</p>
 <p><strong>Content loaded from other servers.</strong> To show the app's typeface and song artwork, your device loads files from Fontshare (Indian Type Foundry) and from the artwork servers of Apple Music, Spotify and SoundCloud. Like any web request, this shares your IP address with those servers.</p>
@@ -104,7 +105,7 @@
 <tr><td>Sign-in tokens</td><td>Until you sign out, delete the account, or sign in on an 11th device (the oldest token is dropped)</td></tr>
 <tr><td>Failed sign-in attempts</td><td>15 minutes</td></tr>
 <tr><td>Monthly ID count</td><td>The current calendar month only</td></tr>
-<tr><td>Purchase records (original transaction ID, product, expiry, appAccountToken)</td><td>Until you delete the account</td></tr>
+<tr><td>Purchase records (original transaction ID, product, expiry, appAccountToken) and remaining pack deep searches</td><td>Until you delete the account</td></tr>
 <tr><td>Phone ID and its free-ID count</td><td>While the account exists, then 30 days after deletion; free-ID counts reset monthly</td></tr>
 <tr><td>Copyright strikes and bans</td><td>Kept after account deletion, with the username, for as long as we need to enforce our repeat-infringer policy (at least 3 years)</td></tr>
 <tr><td>Server and hosting logs (IP address, time, request) and per-IP abuse counters</td><td>No longer than 30 days</td></tr>

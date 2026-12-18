@@ -2,10 +2,14 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["SB77UBWZJA.app.noknow"],
+        "appIDs": [
+          "SB77UBWZJA.app.noknow"
+        ],
         "components": [
-          { "/": "/p/*", "comment": "community post links (future)" },
-          { "/": "/id/*", "comment": "shared ID result links (future)" }
+          {
+            "/": "/c/*",
+            "comment": "crate vote links: open the crate in the app"
+          }
         ]
       }
     ]

@@ -15,7 +15,7 @@
 </head>
 <body><main>
 <h1>Privacy policy</h1>
-<p class="meta">Last updated December 12, 2026</p>
+<p class="meta">Last updated December 21, 2026</p>
 
 <p class="note"><strong>California notice at collection and state privacy rights:</strong> see <a href="#state">State privacy rights notice</a> below for the categories of personal information we collect and the rights you may have. <strong>Users in the EEA and UK:</strong> see <a href="#europe">Notice to European users</a>.</p>
 
@@ -42,6 +42,7 @@
 <li><strong>Content derived from your clip.</strong> While we identify a song we extract words that are sung or spoken in the clip, text shown on screen, and acoustic features such as tempo and key. For a clip you post, our server also writes down the words heard in it so they can be checked against the community rules.</li>
 <li><strong>Account records.</strong> A random account ID, the date you joined, sign-in tokens for up to 10 devices (stored as hashes), recent failed sign-in attempts, how many IDs you've used this month, your in-app activity alerts, moderation decisions about your content, and any copyright strikes or bans.</li>
 <li><strong>Phone ID.</strong> A random ID the app creates for your phone and keeps in its secure storage (the iPhone Keychain), so it stays the same if you reinstall. It says nothing about you; we use it only to stop abuse: one account per phone, and the 3 free IDs a month are counted per phone. If you delete your account, the same phone can make a new one after 30 days.</li>
+<li><strong>Party tickets.</strong> If you buy a ticket to a party sold in NoKnow, we keep a ticket record: your account, the party, the wave, the amount paid, Stripe's payment and checkout IDs, and when your ticket was scanned at the door. The party's host and their door staff see your username, your wave and whether you've checked in. We use your check-in to decide who can vote in a Crates contest tied to that party.</li>
 <li><strong>Purchase records.</strong> If you subscribe or buy a deep-search pack, our server receives a record of the purchase (through RevenueCat). We keep the original transaction ID, the product, the expiry date for subscriptions, and how many pack deep searches you have left. A random ID we create for your account (Apple calls it an "appAccountToken") is attached to the purchase so it unlocks the right account. We never receive your payment card details.</li>
 </ul>
 <h3>Information from other sources</h3>
@@ -54,7 +55,7 @@
 <ul>
 <li><strong>Device and request data:</strong> your IP address, the time of each request, and the app version. Our server and our hosting provider record this in technical logs. We also count sign-ups and sign-ins per IP address to stop abuse.</li>
 </ul>
-<p><strong>Waitlist.</strong> If you join the waitlist at noknow-waitlist.pages.dev, we store your email address, the time you joined and an optional campaign tag from the link you used (for example "tiktok"). We use it only to email you when noknow launches, and we delete the list within 30 days after that email. To be removed sooner, email support@noknow.app from that address. The website can only add an address to the list; nobody can view, change or remove entries through it.</p>
+<p><strong>Waitlist.</strong> If you join the waitlist on noknow.app, we store your email address, the time you joined and an optional campaign tag from the link you used (for example "tiktok"). We use it only to email you when noknow launches, and we delete the list within 30 days after that email. To be removed sooner, email support@noknow.app from that address. The website can only add an address to the list; nobody can view, change or remove entries through it.</p>
 <p>We don't collect your name, email address (unless you email us or join the waitlist), phone number, contacts, precise or approximate location, advertising identifiers, or browsing history.</p>
 <h3>Information stored only on your device</h3>
 <p>Your list of ID'd songs and your saved tracks are stored only in the app on your device. The app also keeps your username and a sign-in token so you stay signed in. Deleting the app deletes them.</p>
@@ -124,10 +125,11 @@
  <li><strong>AudD</strong> receives short audio excerpts to match them against a licensed catalog of recorded music. AudD states that it doesn't retain this audio or train models on it.</li>
  <li><strong>Apple (ShazamKit)</strong>, when enabled, receives an audio signature (not the audio) to match against Apple's music catalog.</li>
  <li><strong>Anthropic</strong> receives the text described under <a href="#tech">Artificial intelligence</a>, both to find songs and to check usernames, posts, comments and clip words.</li>
- <li><strong>Cloudflare</strong> (United States) hosts the waitlist website and stores waitlist email addresses, and runs a bot check (Turnstile) on the sign-up form.</li>
+ <li><strong>Cloudflare</strong> (United States) hosts the noknow.app website. It also still stores the email addresses people gave our earlier waitlist; we don't add to that list any more.</li>
  <li><strong>Firecrawl</strong> receives search terms built from that text to search public SoundCloud listings. We link to SoundCloud and never download audio from it.</li>
  </ul></li>
 <li><strong>RevenueCat, Inc.</strong> runs the in-app subscription system for us. It receives the App Store purchase record and the random ID linked to your account (never your username, password or payment details) so our server can check which plan you have. Its automatic device-identifier collection is turned off.</li>
+<li><strong>Stripe, Inc.</strong> processes party ticket payments. You pay on Stripe's checkout page, so your card details and the email you enter go to Stripe under its own privacy policy, never to us. Stripe tells us the payment went through (or was refunded or disputed) and the amount. The party's host is paid through their own Stripe account.</li>
 <li><strong>Apple, as payment processor.</strong> Subscriptions are sold and billed by Apple through In-App Purchase under Apple's own privacy policy. Apple shares with us only the purchase records described above.</li>
 <li><strong>Services that host the posts you link to.</strong> When we look up the caption of a post you pasted, that service sees a request from our server that includes the link.</li>
 <li><strong>Other users and the public.</strong> Your username, posts, clips, comments, and the ID stamps you give are visible to other users. Upvotes and hunting are shown as counts. Your interests, settings, reports and blocks aren't shown to anyone. Others may copy or share what you post, and we aren't responsible for that.</li>
